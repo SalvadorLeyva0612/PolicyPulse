@@ -1,2 +1,2 @@
-# -PolicyPulse
-una plataforma de datos de seguros (tu dominio). Recibe archivos de pólizas y siniestros sin duplicarlos, los organiza en un modelo de datos con dbt sobre Postgres y muestra indicadores en una API .NET. Además tiene un servidor MCP en C# para que Claude conteste preguntas de negocio con acceso de solo lectura. Todo sale a Azure con GitHub Actions.
+Insurance data platform: idempotent ingestion of policy and claims files, a dbt star-schema warehouse on PostgreSQL, a .NET KPI API, and an MCP server so AI assistants can query KPIs safely. CI/CD with GitHub Actions to Azure.
+🚧 Work in progress, 12-week build (Dec 2026 – Mar 2027).
