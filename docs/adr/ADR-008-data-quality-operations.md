@@ -60,6 +60,7 @@ Ingestion is idempotent (ADR-002), so any retry is safe.
 ### Repository structure
 
 ```
+contracts/              Canonical source-data schemas (pandera), shared by generator and ingestion
 ingestion/              Python ingestion job
 portal/                 FastAPI upload portal
 dbt/                    dbt project

@@ -2,7 +2,7 @@
 
 ## Repository state
 
-The architecture is designed, but no application code exists yet. The repository contains only documentation: [README.md](../README.md), [docs/architecture.md](../docs/architecture.md), and the ADRs in [docs/adr/](../docs/adr/). The ADRs are the source of truth for design decisions. Read the relevant ADR before implementing a component, and update it, or add a new ADR, when a decision changes.
+The architecture is designed and development follows [docs/roadmap.md](../docs/roadmap.md). Design lives in [docs/architecture.md](../docs/architecture.md) and the ADRs in [docs/adr/](../docs/adr/). The local stack is [docker-compose.yml](../docker-compose.yml) (PostgreSQL 17 + Azurite); schemas and per-component roles are created by [infra/local/postgres/](../infra/local/postgres/). The ADRs are the source of truth for design decisions. Read the relevant ADR before implementing a component, and update it, or add a new ADR, when a decision changes.
 
 ## Architecture
 
